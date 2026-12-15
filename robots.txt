@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://gifts.allwomenstalk.com/sitemap.xml
