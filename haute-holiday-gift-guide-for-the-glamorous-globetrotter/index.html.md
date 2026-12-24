@@ -3,7 +3,7 @@ title: "Haute Holiday Gift Guide: for the Glamorous Globetrotter"
 description: "Filed under: Holiday Gift Guide The holidays are full of busy travelers, but did you know that there are two different kinds of travelers?"
 url: "https://gifts.allwomenstalk.com/haute-holiday-gift-guide-for-the-glamorous-globetrotter/"
 category: "gifts"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # Haute Holiday Gift Guide: for the Glamorous Globetrotter
