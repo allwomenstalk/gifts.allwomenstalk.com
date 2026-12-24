@@ -3,7 +3,7 @@ title: "7 Gift Ideas for Your Spouse"
 description: "The gifts we give to and receive from our spouse or significant other do not have to be expensive or store-bought to matter."
 url: "https://gifts.allwomenstalk.com/7-gift-ideas-for-your-spouse/"
 category: "gifts"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # 7 Gift Ideas for Your Spouse
